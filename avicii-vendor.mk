@@ -206,15 +206,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/avicii/proprietary/odm/firmware/tp/20801/FW_GT9886_SAMSUNG.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/20801/FW_GT9886_SAMSUNG.img \
     vendor/oneplus/avicii/proprietary/odm/firmware/tp/20801/FW_GT9886_SAMSUNG_FAE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/20801/FW_GT9886_SAMSUNG_FAE.img \
     vendor/oneplus/avicii/proprietary/odm/firmware/tp/20801/LIMIT_GT9886_SAMSUNG.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/20801/LIMIT_GT9886_SAMSUNG.img \
-    vendor/oneplus/avicii/proprietary/odm/vendor/firmware/gfp9558.b00:$(TARGET_COPY_OUT_ODM)/vendor/firmware/gfp9558.b00 \
-    vendor/oneplus/avicii/proprietary/odm/vendor/firmware/gfp9558.b01:$(TARGET_COPY_OUT_ODM)/vendor/firmware/gfp9558.b01 \
-    vendor/oneplus/avicii/proprietary/odm/vendor/firmware/gfp9558.b02:$(TARGET_COPY_OUT_ODM)/vendor/firmware/gfp9558.b02 \
-    vendor/oneplus/avicii/proprietary/odm/vendor/firmware/gfp9558.b03:$(TARGET_COPY_OUT_ODM)/vendor/firmware/gfp9558.b03 \
-    vendor/oneplus/avicii/proprietary/odm/vendor/firmware/gfp9558.b04:$(TARGET_COPY_OUT_ODM)/vendor/firmware/gfp9558.b04 \
-    vendor/oneplus/avicii/proprietary/odm/vendor/firmware/gfp9558.b05:$(TARGET_COPY_OUT_ODM)/vendor/firmware/gfp9558.b05 \
-    vendor/oneplus/avicii/proprietary/odm/vendor/firmware/gfp9558.b06:$(TARGET_COPY_OUT_ODM)/vendor/firmware/gfp9558.b06 \
-    vendor/oneplus/avicii/proprietary/odm/vendor/firmware/gfp9558.b07:$(TARGET_COPY_OUT_ODM)/vendor/firmware/gfp9558.b07 \
-    vendor/oneplus/avicii/proprietary/odm/vendor/firmware/gfp9558.mdt:$(TARGET_COPY_OUT_ODM)/vendor/firmware/gfp9558.mdt \
     vendor/oneplus/avicii/proprietary/vendor/etc/camera/M_Attribute_AG_BMW_1.1.0.model.hardcode:$(TARGET_COPY_OUT_VENDOR)/etc/camera/M_Attribute_AG_BMW_1.1.0.model.hardcode \
     vendor/oneplus/avicii/proprietary/vendor/etc/camera/ashdr/ncf_pack.ncf:$(TARGET_COPY_OUT_VENDOR)/etc/camera/ashdr/ncf_pack.ncf \
     vendor/oneplus/avicii/proprietary/vendor/etc/camera/ashdr/ncf_pack_imx471.ncf:$(TARGET_COPY_OUT_VENDOR)/etc/camera/ashdr/ncf_pack_imx471.ncf \
@@ -408,29 +399,7 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.cammidasservice@1.0 \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
     com.qti.node.remosaic_odm \
-    fingerprint.18821_goodix9508_G2_4.default \
-    fingerprint.18857_goodix9508_G2_4.default \
-    fingerprint.18865_goodix9558_G3.default \
-    fingerprint.19805_goodix9638_G6_3.default \
-    fingerprint.19805_goodix9678_G6_7.default \
-    fingerprint.19811_goodix9638_G6.default \
-    fingerprint.20801_goodix9558_G3.default \
-    fingerprint.20813_goodix9578_G3.default \
-    fingerprint.20828_goodix9678.default \
-    fingerprint.goodix9608_G5.default \
-    fingerprint.goodix9638_G6.default \
     libSonyIMX471RmscLibrary \
-    libgf_hal_19805_G6_3_oplus \
-    libgf_hal_19805_G6_7_oplus \
-    libgf_hal_19811_G6_oplus \
-    libgf_hal_20828_G6_7_oplus \
-    libgf_hal_G5_oplus \
-    libgf_hal_G6_oplus \
-    libgf_ud_hal_18821_G2_4_oplus \
-    libgf_ud_hal_18857_G2_4_oplus \
-    libgf_ud_hal_18865_G3_oplus \
-    libgf_ud_hal_20801_G3_oplus \
-    libgf_ud_hal_20813_G3_oplus \
     libormshalclient \
     libvl53l1_daemon \
     sensors.hal.tof \
